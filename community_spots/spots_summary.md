@@ -1,0 +1,39 @@
+# Community trouble spots - seed from chat history (12/17/2026, not published)
+
+One line per entry: id | app | spot | approach/movement | status | ok/fail | last_confirmed | best fix
+
+- S001 | InRoute | US-30 WB -> US-30 WB (bypass) (40.883,-84.524) | WB straight | verified | 1/1 | 2026-12-17 | zone c 40.88105,-84.52643 | hold 40.88105,-84.52643 - user hold on US-30 WB mainline just past the exit's diverge
+- S002 | Hammer | US-30 WB -> US-30 WB (bypass) (40.883,-84.524) | WB straight | submitted | 0/1 | - | zone - | hold 40.88105,-84.52643 - hold moved to user spot (carried from InRoute fix); not confirmed in Hammer
+- S003 | InRoute | US-24 WB (Washington St) -> US-24 SB (N Railroad St, one-way) (40.74614,-86.76457) | WB left | verified | 1/2 | 2026-12-17 | zone - | removed pin - remove the first turn pin (onto the one-way); the next pin (T_MONT2) holds the turn alone
+- S004 | InRoute | US-24 SB (N Railroad St, one-way) -> US-24 WB (W Broadway St) (40.74507,-86.76484) | SB right | verified | 1/1 | 2026-12-17 | zone c 40.74507,-86.76484 | stop-bar 40.74507,-86.76484 - user stop-bar pin kept; with the first turn pin removed this pin holds both turns
+- S005 | Hammer | US-24 WB -> US-24 WB (40.75,-86.756) | WB straight | submitted | 0/1 | - | zone - | profile setting - set app vehicle height to empty 13'6" with no extra clearance margin
+- S006 | InRoute | US-24 WB -> US-24 WB (40.7455,-86.7645) | WB left | submitted | 0/1 | - | zone - | none recorded
+- S007 | InRoute | I-39 SB Exit 14 horseshoe ramp -> US-24 EB (40.7366,-89.037) | SB ramp-exit | submitted | 0/2 | - | zone - | ramp terminal 40.73667,-89.03698 - user pin at ramp terminal where ramp meets US-24 (also the RIGHT onto US-24)
+- S008 | InRoute | I-80 WB Exit 239 on-ramp -> I-380 NB (41.6987,-91.6402) | NB ramp-merge | verified | 1/1 | 2026-11-28 | zone c 41.69866,-91.64025 | on-ramp after diverge 41.69866,-91.64025 - user pin on the I-380 NB on-ramp, ~139 m before merge; user: the one real problem was taken care of
+- S009 | InRoute | MN 77 NB -> I-494 WB (44.8632,-93.2469) | NB ramp-merge | submitted | 0/1 | - | zone - | loop ramp 44.86314,-93.24694 - moved along loop: 58 m from competing ramp, 32 m from MN 77
+- S010 | InRoute | I-494 NB north end Exit 27 -> I-94 WB (45.0898,-93.4463) | NB ramp-merge | verified | 1/2 | 2026-12-17 | zone c 45.09419,-93.44752 | mainline past merge 45.09419,-93.44752 - user pin north on I-94 WB past the I-694/Fish Lake interchange split near Arbor Lakes; InRoute screenshot confirmed clean straight path onto I-94 WB with no Hemlock Ln loop
+- S011 | InRoute | 74th St S -> lot drive (end) (45.45613,-94.11291) | WB right | submitted | 0/1 | - | zone - | end on public street 45.45614,-94.11293 - END on 74th St S centerline at intended drive
+- S012 | InRoute | I-35 SB -> I-80 EB (cloverleaf loop) (41.654,-93.577) | SB ramp-merge | verified | 1/1 | 2026-12-04 | zone c 41.65458,-93.57673 | loop ramp 41.65458,-93.57673 - prior-trip cloverleaf pin, 273 m past diverge; user screenshot: holds loop
+- S013 | Hammer | I-35 SB -> I-80 EB (cloverleaf loop) (41.654,-93.577) | SB ramp-merge | verified | 1/0 | 2026-12-04 | zone c 41.65339,-93.57726 | loop ramp 41.6522,-93.57778 - worked in Hammer (user confirmed)
+- S014 | InRoute | IN-109 NB (Scatterfield Rd) -> I-69 N on-ramp (40.05195,-85.65275) | NB right | submitted | 0/2 | - | zone - | proposed - step-3 minor move onto ramp just past diverge, clear of lot drive (not tested)
+- S015 | InRoute | US-36 EB (Pendleton) -> US-36 EB (40.00138,-85.73329) | EB right | submitted | 0/2 | - | zone - | proposed - step-3 minor move onto the slip lane, clear of lot drives (not tested)
+- S016 | InRoute | US-52 EB / US-231 SB -> US-52 E / US-231 S (40.46562,-86.95356) | EB right | submitted | 0/1 | - | zone - | stop-bar on approach 40.46742,-86.95385 - process-test stop bar west of the right, east of Bethel
+- S017 | InRoute | US-231 SB -> I-74 W on-ramp (40.0815,-86.9055) | SB right | submitted | 0/1 | - | zone - | stop-bar on approach 40.08176,-86.90397 - process-test stop bar on US-231 SB before ramp, H_I74 kept after merge
+- S018 | InRoute | lot drive (private) -> CR 46 (43.65716,-93.315) | NB left | submitted | 0/1 | - | zone - | removed pin - remove pin on private drive
+- S019 | InRoute | Hemlock Blvd EB -> SD 11 SB (43.61644,-96.5735) | EB right | verified | 1/1 | 2026-11-12 | zone c 43.61644,-96.5735 | stop-bar on approach 43.61644,-96.5735 - moved to stop bar 122 m before turn; logged fixed 11/12
+- S020 | InRoute | IA 9 -> IA 9 (narrow bridge) (43.43262,-95.90376) | EB straight | submitted | 0/1 | - | zone - | none recorded
+- S021 | InRoute | US 59 SB -> IA 3 EB (42.77254,-95.55406) | SB left | submitted | 0/1 | - | zone - | post-turn hold - added post-turn hold 200 m onto IA 3 EB; later removed, user: Cherokee is fine
+- S022 | InRoute | I-80 EB -> I-80 EB (41.3945,-89.5731) | EB straight | submitted | 0/1 | - | zone - | removed pin - parking as POI only, never a route via
+- S023 | Hammer | I-70 EB -> Exit 147 off-ramp to IL 1 S (39.4206,-87.6985) | EB ramp-exit | submitted | 0/1 | - | zone - | ramp after diverge 39.42047,-87.6962 - moved onto middle of Exit 147 off-ramp
+- S024 | Hammer | US-24 EB -> US-24/US-45 NB (Crescent St) (40.75187,-87.99681) | EB left | submitted | 0/1 | - | zone - | user pin 40.75187,-87.99681 - user: this point would also work, labeled wrong-way pork chop
+- S025 | Google | US-36 EB -> IN-109 NB (40.00436,-85.63749) | EB left | verified | 1/0 | 2026-11-18 | zone c 40.02815,-85.64512 | stop-bar 40.00436,-85.63749 - user stop-line pin; Google check no longer showed U-turn
+- S026 | Hammer | US-36 EB -> IN-109 NB (40.00436,-85.63749) | EB left | verified | 1/1 | 2026-11-18 | zone c 40.00437,-85.63727 | just past map-line split 40.00437,-85.63727 - user fix just past stop bar inside intersection on EB/left-turn line; Hammer preview clean
+- S027 | Google | I-29 Exit 112 off-ramp -> I-29 NB on-ramp (42.0269,-96.1293) | EB straight | verified | 1/1 | 2026-11-18 | zone c 42.02713,-96.12939 | stop-bar ramp end 42.02688,-96.12909 - pin legs; POI 'median removed, cross direct'
+- S028 | Hammer | US-24 EB off-ramp -> US-24 EB on-ramp (straight across) (41.14305,-84.84858) | EB straight | verified | 1/0 | 2026-11-19 | zone c 41.14305,-84.84854 | ramp-end stop bar 41.14305,-84.84854 - user pin: 'perfect in hammer'
+- S029 | InRoute | US-24 EB off-ramp -> US-24 EB on-ramp (straight across) (41.14305,-84.84858) | EB straight | verified | 1/1 | 2026-11-19 | zone - | POI instead of route pin - make exit start a POI with no ramp travel; route recalculates down the ramp
+- S030 | Hammer | I-240 WB -> I-240 WB (35.6004,-82.5472) | WB straight | submitted | 0/1 | - | zone - | hold on bridge/overpass deck 35.60041,-82.54717 - user anchor on interstate at overpass
+- S031 | Hammer | I-26 WB -> I-26 WB (35.7266,-82.5552) | WB straight | submitted | 0/1 | - | zone - | hold on bridge/overpass deck 35.72657,-82.55519 - user anchor on interstate at overpass
+- S032 | Hammer | I-26 WB -> I-26 WB (36.123,-82.4463) | WB straight | submitted | 0/1 | - | zone - | hold on bridge/overpass deck 36.1228,-82.44633 - user anchor on interstate at overpass
+- S033 | Hammer | I-65 NB -> I-65 NB (39.2555,-85.954) | NB straight | submitted | 0/1 | - | zone - | hold on bridge/overpass deck 39.25553,-85.95401 - user anchor on interstate at overpass
+- S034 | InRoute | I-35W NB -> I-494 WB (flyover) (44.86292,-93.29982) | NB ramp-merge | verified | 1/1 | 2026-12-17 | zone c 44.86292,-93.29982 | flyover ramp 44.86292,-93.29982 - user pin up on the I-35W NB to I-494 WB flyover; avoids American Blvd W / Lyndale Ave S loop
+- S035 | Hammer | Stearns CR 75 SB -> 74th St S EB (45.45584,-94.11631) | SB left | verified | 1/1 | 2026-12-17 | zone c 45.45584,-94.11631 | end at intersection 45.45584,-94.11631 - Hammer does not recognize 74th St S as a road; end Hammer route on CR 75 SB at 74th St S

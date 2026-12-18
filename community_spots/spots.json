@@ -1,0 +1,1439 @@
+{
+  "schema": "community_spots SCHEMA.md (draft 12/17/2026)",
+  "generated": "2026-12-17",
+  "entries": [
+    {
+      "id": "S001",
+      "lat": 40.883,
+      "lon": -84.524,
+      "road_from": "US-30 WB",
+      "road_to": "US-30 WB (bypass)",
+      "approach_direction": "WB",
+      "movement": "straight",
+      "app": "InRoute",
+      "problem": "Left US-30 WB at the east Van Wert interchange (Lincoln Hwy) and rejoined at a hold ~2 mi west",
+      "fixes": [
+        {
+          "role": "hold",
+          "ok": true,
+          "votes": 1,
+          "lat": 40.88105,
+          "lon": -84.52643,
+          "pin": true,
+          "fix": "user hold on US-30 WB mainline just past the exit's diverge"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 40.88524,
+          "lon": -84.55005,
+          "why": "bot hold ~2 mi downstream; app left at the interchange and rejoined here"
+        }
+      ],
+      "zone": {
+        "min_lat": 40.88105,
+        "max_lat": 40.88105,
+        "min_lon": -84.52643,
+        "max_lon": -84.52643,
+        "center": [
+          40.88105,
+          -84.52643
+        ]
+      },
+      "success_count": 1,
+      "fail_count": 1,
+      "votes_up": 1,
+      "votes_down": 0,
+      "status": "verified",
+      "last_confirmed": "2026-12-17"
+    },
+    {
+      "id": "S002",
+      "lat": 40.883,
+      "lon": -84.524,
+      "road_from": "US-30 WB",
+      "road_to": "US-30 WB (bypass)",
+      "approach_direction": "WB",
+      "movement": "straight",
+      "app": "Hammer",
+      "problem": "Detoured off US-30 via Lincoln Hwy/US-127 through town around 14'3\" clearance markers; vehicle 13'6\" empty",
+      "fixes": [
+        {
+          "role": "hold",
+          "ok": false,
+          "votes": 0,
+          "lat": 40.88105,
+          "lon": -84.52643,
+          "pin": true,
+          "fix": "hold moved to user spot (carried from InRoute fix); not confirmed in Hammer"
+        },
+        {
+          "role": "profile setting",
+          "ok": false,
+          "votes": 0,
+          "pin": false,
+          "fix": "set app vehicle height to empty 13'6\" with no extra clearance margin"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 40.88524,
+          "lon": -84.55005,
+          "why": "bot hold added; no Hammer confirmation recorded"
+        }
+      ],
+      "zone": null,
+      "success_count": 0,
+      "fail_count": 1,
+      "votes_up": 0,
+      "votes_down": 0,
+      "status": "submitted",
+      "last_confirmed": null,
+      "vehicle_class": "oversize empty, height under 13'6\""
+    },
+    {
+      "id": "S003",
+      "lat": 40.74614,
+      "lon": -86.76457,
+      "road_from": "US-24 WB (Washington St)",
+      "road_to": "US-24 SB (N Railroad St, one-way)",
+      "approach_direction": "WB",
+      "movement": "left",
+      "app": "InRoute",
+      "problem": "Misrouted the left onto the one-way street even with stop-bar pins at user spots",
+      "fixes": [
+        {
+          "role": "removed pin",
+          "ok": true,
+          "votes": 1,
+          "pin": false,
+          "fix": "remove the first turn pin (onto the one-way); the next pin (T_MONT2) holds the turn alone"
+        },
+        {
+          "role": "stop-bar",
+          "ok": false,
+          "votes": 0,
+          "lat": 40.74614,
+          "lon": -86.76457,
+          "pin": true,
+          "fix": "user stop-bar spot for the first turn; still misrouted"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 40.74612,
+          "lon": -86.7642,
+          "why": "bot turn pin drifted ~31 m from user's stop-bar spot"
+        },
+        {
+          "lat": 40.74614,
+          "lon": -86.76457,
+          "why": "user stop-bar pin; misroute remained until pin removed"
+        }
+      ],
+      "zone": null,
+      "success_count": 1,
+      "fail_count": 2,
+      "votes_up": 1,
+      "votes_down": 0,
+      "status": "verified",
+      "last_confirmed": "2026-12-17"
+    },
+    {
+      "id": "S004",
+      "lat": 40.74507,
+      "lon": -86.76484,
+      "road_from": "US-24 SB (N Railroad St, one-way)",
+      "road_to": "US-24 WB (W Broadway St)",
+      "approach_direction": "SB",
+      "movement": "right",
+      "app": "InRoute",
+      "problem": "Right turn misrouted while the preceding turn pin was present",
+      "fixes": [
+        {
+          "role": "stop-bar",
+          "ok": true,
+          "votes": 1,
+          "lat": 40.74507,
+          "lon": -86.76484,
+          "pin": true,
+          "fix": "user stop-bar pin kept; with the first turn pin removed this pin holds both turns"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 40.7454,
+          "lon": -86.76481,
+          "why": "bot turn pin drifted ~37 m from user's stop-bar spot"
+        }
+      ],
+      "zone": {
+        "min_lat": 40.74507,
+        "max_lat": 40.74507,
+        "min_lon": -86.76484,
+        "max_lon": -86.76484,
+        "center": [
+          40.74507,
+          -86.76484
+        ]
+      },
+      "success_count": 1,
+      "fail_count": 1,
+      "votes_up": 1,
+      "votes_down": 0,
+      "status": "verified",
+      "last_confirmed": "2026-12-17"
+    },
+    {
+      "id": "S005",
+      "lat": 40.75,
+      "lon": -86.756,
+      "road_from": "US-24 WB",
+      "road_to": "US-24 WB",
+      "approach_direction": "WB",
+      "movement": "straight",
+      "app": "Hammer",
+      "problem": "Detoured via IN-39 N / Norway / Shafer Dr around a 14'7\" clearance marker; vehicle 13'6\" empty",
+      "fixes": [
+        {
+          "role": "profile setting",
+          "ok": false,
+          "votes": 0,
+          "pin": false,
+          "fix": "set app vehicle height to empty 13'6\" with no extra clearance margin"
+        },
+        {
+          "role": "hold",
+          "ok": false,
+          "votes": 0,
+          "lat": 40.75052,
+          "lon": -86.75363,
+          "pin": true,
+          "fix": "bot hold on US-24 WB east of town, west of IN-39 jct"
+        }
+      ],
+      "exclusions": [],
+      "zone": null,
+      "success_count": 0,
+      "fail_count": 1,
+      "votes_up": 0,
+      "votes_down": 0,
+      "status": "submitted",
+      "last_confirmed": null,
+      "vehicle_class": "oversize empty, height under 13'6\""
+    },
+    {
+      "id": "S006",
+      "lat": 40.7455,
+      "lon": -86.7645,
+      "road_from": "US-24 WB",
+      "road_to": "US-24 WB",
+      "approach_direction": "WB",
+      "movement": "left",
+      "app": "InRoute",
+      "problem": "Earlier build: pin 12.8 m from Washington St caused a loop (11/24); last-trip pin forced N Illinois St",
+      "fixes": [],
+      "exclusions": [
+        {
+          "lat": 40.746,
+          "lon": -86.76345,
+          "why": "last-trip pin forced N Illinois St (not US-24)"
+        }
+      ],
+      "zone": null,
+      "success_count": 0,
+      "fail_count": 1,
+      "votes_up": 0,
+      "votes_down": 0,
+      "status": "submitted",
+      "last_confirmed": null,
+      "note": "older pin coordinate for the 12.8 m case not found"
+    },
+    {
+      "id": "S007",
+      "lat": 40.7366,
+      "lon": -89.037,
+      "road_from": "I-39 SB Exit 14 horseshoe ramp",
+      "road_to": "US-24 EB",
+      "approach_direction": "SB",
+      "movement": "ramp-exit",
+      "app": "InRoute",
+      "problem": "Horseshoe ramp pin snapped to I-39 SB mainline; route continued I-39 S to I-55 / U-turn at Kappa",
+      "fixes": [
+        {
+          "role": "ramp terminal",
+          "ok": false,
+          "votes": 0,
+          "lat": 40.73667,
+          "lon": -89.03698,
+          "pin": true,
+          "fix": "user pin at ramp terminal where ramp meets US-24 (also the RIGHT onto US-24)"
+        },
+        {
+          "role": "hold",
+          "ok": false,
+          "votes": 0,
+          "lat": 40.7386,
+          "lon": -88.95,
+          "pin": true,
+          "fix": "hold on US-24 ~7 km east (added out of order; superseded by user pin)"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 40.73403,
+          "lon": -89.03557,
+          "why": "mid-ramp pin 300 m past diverge, snapped to mainline"
+        }
+      ],
+      "zone": null,
+      "success_count": 0,
+      "fail_count": 2,
+      "votes_up": 0,
+      "votes_down": 0,
+      "status": "submitted",
+      "last_confirmed": null,
+      "note": "v4 sent 12/8; no driver confirmation recorded"
+    },
+    {
+      "id": "S008",
+      "lat": 41.6987,
+      "lon": -91.6402,
+      "road_from": "I-80 WB Exit 239 on-ramp",
+      "road_to": "I-380 NB",
+      "approach_direction": "NB",
+      "movement": "ramp-merge",
+      "app": "InRoute",
+      "problem": "Left I-380 NB and detoured via Penn St / North Liberty / IA-965, rejoined near Shueyville",
+      "fixes": [
+        {
+          "role": "on-ramp after diverge",
+          "ok": true,
+          "votes": 1,
+          "lat": 41.69866,
+          "lon": -91.64025,
+          "pin": true,
+          "fix": "user pin on the I-380 NB on-ramp, ~139 m before merge; user: the one real problem was taken care of"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 41.71046,
+          "lon": -91.64194,
+          "why": "hold on I-380 mainline past merge; detour happened after it"
+        }
+      ],
+      "zone": {
+        "min_lat": 41.69866,
+        "max_lat": 41.69866,
+        "min_lon": -91.64025,
+        "max_lon": -91.64025,
+        "center": [
+          41.69866,
+          -91.64025
+        ]
+      },
+      "success_count": 1,
+      "fail_count": 1,
+      "votes_up": 1,
+      "votes_down": 0,
+      "status": "verified",
+      "last_confirmed": "2026-11-28"
+    },
+    {
+      "id": "S009",
+      "lat": 44.8632,
+      "lon": -93.2469,
+      "road_from": "MN 77 NB",
+      "road_to": "I-494 WB",
+      "approach_direction": "NB",
+      "movement": "ramp-merge",
+      "app": "InRoute",
+      "problem": "Left MN 77 at Lindau Ln, via 24th Ave to I-494 corridor",
+      "fixes": [
+        {
+          "role": "loop ramp",
+          "ok": false,
+          "votes": 0,
+          "lat": 44.86314,
+          "lon": -93.24694,
+          "pin": true,
+          "fix": "moved along loop: 58 m from competing ramp, 32 m from MN 77"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 44.86318,
+          "lon": -93.24683,
+          "why": "loop pin 50 m from competing ramp reachable from frontage ramps"
+        }
+      ],
+      "zone": null,
+      "success_count": 0,
+      "fail_count": 1,
+      "votes_up": 0,
+      "votes_down": 0,
+      "status": "submitted",
+      "last_confirmed": null
+    },
+    {
+      "id": "S010",
+      "lat": 45.0898,
+      "lon": -93.4463,
+      "road_from": "I-494 NB north end Exit 27",
+      "road_to": "I-94 WB",
+      "approach_direction": "NB",
+      "movement": "ramp-merge",
+      "app": "InRoute",
+      "problem": "Went I-94 E / I-694 to Hemlock Ln / CR 61, looped and came back west",
+      "fixes": [
+        {
+          "role": "ramp after fork",
+          "ok": false,
+          "votes": 0,
+          "lat": 45.09024,
+          "lon": -93.44618,
+          "pin": true,
+          "fix": "~400 m past fork, 91 m from I-94 E ramp"
+        },
+        {
+          "role": "mainline past merge",
+          "ok": true,
+          "votes": 1,
+          "lat": 45.09419,
+          "lon": -93.44752,
+          "pin": true,
+          "fix": "user pin north on I-94 WB past the I-694/Fish Lake interchange split near Arbor Lakes; InRoute screenshot confirmed clean straight path onto I-94 WB with no Hemlock Ln loop"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 45.08915,
+          "lon": -93.44636,
+          "why": "ramp pin 35.5 m from I-94 E / I-694 ramp off same fork"
+        },
+        {
+          "lat": 45.08974,
+          "lon": -93.44626,
+          "why": "ramp pin near I-494/I-694 split snapped InRoute onto I-694 EB loop out to Hemlock Ln N"
+        }
+      ],
+      "zone": {
+        "min_lat": 45.09419,
+        "max_lat": 45.09419,
+        "min_lon": -93.44752,
+        "max_lon": -93.44752,
+        "center": [
+          45.09419,
+          -93.44752
+        ]
+      },
+      "success_count": 1,
+      "fail_count": 2,
+      "votes_up": 1,
+      "votes_down": 0,
+      "status": "verified",
+      "last_confirmed": "2026-12-17"
+    },
+    {
+      "id": "S011",
+      "lat": 45.45613,
+      "lon": -94.11291,
+      "road_from": "74th St S",
+      "road_to": "lot drive (end)",
+      "approach_direction": "WB",
+      "movement": "right",
+      "app": "InRoute",
+      "problem": "END near front-lot drive drew route around cul-de-sac into yard (after-hours drive)",
+      "fixes": [
+        {
+          "role": "end on public street",
+          "ok": false,
+          "votes": 0,
+          "lat": 45.45614,
+          "lon": -94.11293,
+          "pin": true,
+          "fix": "END on 74th St S centerline at intended drive"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 45.45611,
+          "lon": -94.11295,
+          "why": "END 4 m off street, ~30 m from aisle to yard"
+        }
+      ],
+      "zone": null,
+      "success_count": 0,
+      "fail_count": 1,
+      "votes_up": 0,
+      "votes_down": 0,
+      "status": "submitted",
+      "last_confirmed": null
+    },
+    {
+      "id": "S012",
+      "lat": 41.654,
+      "lon": -93.577,
+      "road_from": "I-35 SB",
+      "road_to": "I-80 EB (cloverleaf loop)",
+      "approach_direction": "SB",
+      "movement": "ramp-merge",
+      "app": "InRoute",
+      "problem": "Snapped to I-80/I-35 mainline, ran west past junction and hairpinned back",
+      "fixes": [
+        {
+          "role": "loop ramp",
+          "ok": true,
+          "votes": 1,
+          "lat": 41.65458,
+          "lon": -93.57673,
+          "pin": true,
+          "fix": "prior-trip cloverleaf pin, 273 m past diverge; user screenshot: holds loop"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 41.6522,
+          "lon": -93.57778,
+          "why": "~550 m down loop; snapped to mainline"
+        }
+      ],
+      "zone": {
+        "min_lat": 41.65458,
+        "max_lat": 41.65458,
+        "min_lon": -93.57673,
+        "max_lon": -93.57673,
+        "center": [
+          41.65458,
+          -93.57673
+        ]
+      },
+      "success_count": 1,
+      "fail_count": 1,
+      "votes_up": 1,
+      "votes_down": 0,
+      "status": "verified",
+      "last_confirmed": "2026-12-04"
+    },
+    {
+      "id": "S013",
+      "lat": 41.654,
+      "lon": -93.577,
+      "road_from": "I-35 SB",
+      "road_to": "I-80 EB (cloverleaf loop)",
+      "approach_direction": "SB",
+      "movement": "ramp-merge",
+      "app": "Hammer",
+      "problem": "None: routed fine in Hammer with either pin",
+      "fixes": [
+        {
+          "role": "loop ramp",
+          "ok": true,
+          "votes": 1,
+          "lat": 41.6522,
+          "lon": -93.57778,
+          "pin": true,
+          "fix": "worked in Hammer (user confirmed)"
+        },
+        {
+          "role": "loop ramp",
+          "ok": false,
+          "votes": 0,
+          "lat": 41.65458,
+          "lon": -93.57673,
+          "pin": true,
+          "fix": "also fine"
+        }
+      ],
+      "exclusions": [],
+      "zone": {
+        "min_lat": 41.6522,
+        "max_lat": 41.65458,
+        "min_lon": -93.57778,
+        "max_lon": -93.57673,
+        "center": [
+          41.65339,
+          -93.57726
+        ]
+      },
+      "success_count": 1,
+      "fail_count": 0,
+      "votes_up": 1,
+      "votes_down": 0,
+      "status": "verified",
+      "last_confirmed": "2026-12-04"
+    },
+    {
+      "id": "S014",
+      "lat": 40.05195,
+      "lon": -85.65275,
+      "road_from": "IN-109 NB (Scatterfield Rd)",
+      "road_to": "I-69 N on-ramp",
+      "approach_direction": "NB",
+      "movement": "right",
+      "app": "InRoute",
+      "problem": "Loop south through restaurant lots and E 64th St before ramp; recurred next run",
+      "fixes": [
+        {
+          "role": "proposed",
+          "ok": false,
+          "votes": 0,
+          "pin": false,
+          "fix": "step-3 minor move onto ramp just past diverge, clear of lot drive (not tested)"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 40.05195,
+          "lon": -85.65275,
+          "why": "user ramp-entrance pin; snapped to adjacent lot drive"
+        }
+      ],
+      "zone": null,
+      "success_count": 0,
+      "fail_count": 2,
+      "votes_up": 0,
+      "votes_down": 0,
+      "status": "submitted",
+      "last_confirmed": null
+    },
+    {
+      "id": "S015",
+      "lat": 40.00138,
+      "lon": -85.73329,
+      "road_from": "US-36 EB (Pendleton)",
+      "road_to": "US-36 EB",
+      "approach_direction": "EB",
+      "movement": "right",
+      "app": "InRoute",
+      "problem": "Loop through restaurant lot and around right-turn slip lane; recurred next run",
+      "fixes": [
+        {
+          "role": "proposed",
+          "ok": false,
+          "votes": 0,
+          "pin": false,
+          "fix": "step-3 minor move onto the slip lane, clear of lot drives (not tested)"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 40.00138,
+          "lon": -85.73329,
+          "why": "stop-bar pin within ~30 m of lot entrances"
+        }
+      ],
+      "zone": null,
+      "success_count": 0,
+      "fail_count": 2,
+      "votes_up": 0,
+      "votes_down": 0,
+      "status": "submitted",
+      "last_confirmed": null
+    },
+    {
+      "id": "S016",
+      "lat": 40.46562,
+      "lon": -86.95356,
+      "road_from": "US-52 EB / US-231 SB",
+      "road_to": "US-52 E / US-231 S",
+      "approach_direction": "EB",
+      "movement": "right",
+      "app": "InRoute",
+      "problem": "Post-turn pin on node shared with Bethel Dr routed through Bethel Dr",
+      "fixes": [
+        {
+          "role": "stop-bar on approach",
+          "ok": false,
+          "votes": 0,
+          "lat": 40.46742,
+          "lon": -86.95385,
+          "pin": true,
+          "fix": "process-test stop bar west of the right, east of Bethel"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 40.46562,
+          "lon": -86.95356,
+          "why": "pin on shared node with Bethel Dr"
+        }
+      ],
+      "zone": null,
+      "success_count": 0,
+      "fail_count": 1,
+      "votes_up": 0,
+      "votes_down": 0,
+      "status": "submitted",
+      "last_confirmed": null
+    },
+    {
+      "id": "S017",
+      "lat": 40.0815,
+      "lon": -86.9055,
+      "road_from": "US-231 SB",
+      "road_to": "I-74 W on-ramp",
+      "approach_direction": "SB",
+      "movement": "right",
+      "app": "InRoute",
+      "problem": "Mid-ramp pin past turn looped via business lot and W 300 N",
+      "fixes": [
+        {
+          "role": "stop-bar on approach",
+          "ok": false,
+          "votes": 0,
+          "lat": 40.08176,
+          "lon": -86.90397,
+          "pin": true,
+          "fix": "process-test stop bar on US-231 SB before ramp, H_I74 kept after merge"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 40.0813,
+          "lon": -86.90708,
+          "why": "on-ramp pin past the turn"
+        }
+      ],
+      "zone": null,
+      "success_count": 0,
+      "fail_count": 1,
+      "votes_up": 0,
+      "votes_down": 0,
+      "status": "submitted",
+      "last_confirmed": null
+    },
+    {
+      "id": "S018",
+      "lat": 43.65716,
+      "lon": -93.315,
+      "road_from": "lot drive (private)",
+      "road_to": "CR 46",
+      "approach_direction": "NB",
+      "movement": "left",
+      "app": "InRoute",
+      "problem": "Pin on private-tagged drive; snapped to service road, looped via 780th Ave / CR 46",
+      "fixes": [
+        {
+          "role": "removed pin",
+          "ok": false,
+          "votes": 0,
+          "pin": false,
+          "fix": "remove pin on private drive"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 43.65716,
+          "lon": -93.315,
+          "why": "END/START on private drive"
+        }
+      ],
+      "zone": null,
+      "success_count": 0,
+      "fail_count": 1,
+      "votes_up": 0,
+      "votes_down": 0,
+      "status": "submitted",
+      "last_confirmed": null
+    },
+    {
+      "id": "S019",
+      "lat": 43.61644,
+      "lon": -96.5735,
+      "road_from": "Hemlock Blvd EB",
+      "road_to": "SD 11 SB",
+      "approach_direction": "EB",
+      "movement": "right",
+      "app": "InRoute",
+      "problem": "Turn pin snapped to side street; looped the block",
+      "fixes": [
+        {
+          "role": "stop-bar on approach",
+          "ok": true,
+          "votes": 1,
+          "lat": 43.61644,
+          "lon": -96.5735,
+          "pin": true,
+          "fix": "moved to stop bar 122 m before turn; logged fixed 11/12"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 43.6164,
+          "lon": -96.57255,
+          "why": "original pin near side street"
+        }
+      ],
+      "zone": {
+        "min_lat": 43.61644,
+        "max_lat": 43.61644,
+        "min_lon": -96.5735,
+        "max_lon": -96.5735,
+        "center": [
+          43.61644,
+          -96.5735
+        ]
+      },
+      "success_count": 1,
+      "fail_count": 1,
+      "votes_up": 1,
+      "votes_down": 0,
+      "status": "verified",
+      "last_confirmed": "2026-11-12"
+    },
+    {
+      "id": "S020",
+      "lat": 43.43262,
+      "lon": -95.90376,
+      "road_from": "IA 9",
+      "road_to": "IA 9 (narrow bridge)",
+      "approach_direction": "EB",
+      "movement": "straight",
+      "app": "InRoute",
+      "problem": "POI/via pin snapped into farm driveway; route up driveway and back (U-turn)",
+      "fixes": [],
+      "exclusions": [
+        {
+          "lat": 43.43262,
+          "lon": -95.90376,
+          "why": "pin snapped to driveway"
+        }
+      ],
+      "zone": null,
+      "success_count": 0,
+      "fail_count": 1,
+      "votes_up": 0,
+      "votes_down": 0,
+      "status": "submitted",
+      "last_confirmed": null,
+      "note": "logged, not fixed"
+    },
+    {
+      "id": "S021",
+      "lat": 42.77254,
+      "lon": -95.55406,
+      "road_from": "US 59 SB",
+      "road_to": "IA 3 EB",
+      "approach_direction": "SB",
+      "movement": "left",
+      "app": "InRoute",
+      "problem": "Skipped left onto IA 3; city-street detour through Cherokee",
+      "fixes": [
+        {
+          "role": "post-turn hold",
+          "ok": false,
+          "votes": 0,
+          "pin": false,
+          "fix": "added post-turn hold 200 m onto IA 3 EB; later removed, user: Cherokee is fine"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 42.77254,
+          "lon": -95.55406,
+          "why": "pin on US 59 at junction"
+        }
+      ],
+      "zone": null,
+      "success_count": 0,
+      "fail_count": 1,
+      "votes_up": 0,
+      "votes_down": 0,
+      "status": "submitted",
+      "last_confirmed": null
+    },
+    {
+      "id": "S022",
+      "lat": 41.3945,
+      "lon": -89.5731,
+      "road_from": "I-80 EB",
+      "road_to": "I-80 EB",
+      "approach_direction": "EB",
+      "movement": "straight",
+      "app": "InRoute",
+      "problem": "Parking via on rest-area ramp pulled route through rest-area loop",
+      "fixes": [
+        {
+          "role": "removed pin",
+          "ok": false,
+          "votes": 0,
+          "pin": false,
+          "fix": "parking as POI only, never a route via"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 41.3945,
+          "lon": -89.57314,
+          "why": "parking via on rest-area entrance ramp"
+        }
+      ],
+      "zone": null,
+      "success_count": 0,
+      "fail_count": 1,
+      "votes_up": 0,
+      "votes_down": 0,
+      "status": "submitted",
+      "last_confirmed": null
+    },
+    {
+      "id": "S023",
+      "lat": 39.4206,
+      "lon": -87.6985,
+      "road_from": "I-70 EB",
+      "road_to": "Exit 147 off-ramp to IL 1 S",
+      "approach_direction": "EB",
+      "movement": "ramp-exit",
+      "app": "Hammer",
+      "problem": "Loop after exit pin; pin sat on I-70 mainline ~75 m before ramp split",
+      "fixes": [
+        {
+          "role": "ramp after diverge",
+          "ok": false,
+          "votes": 0,
+          "lat": 39.42047,
+          "lon": -87.6962,
+          "pin": true,
+          "fix": "moved onto middle of Exit 147 off-ramp"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 39.42039,
+          "lon": -87.70067,
+          "why": "on mainline before ramp split"
+        }
+      ],
+      "zone": null,
+      "success_count": 0,
+      "fail_count": 1,
+      "votes_up": 0,
+      "votes_down": 0,
+      "status": "submitted",
+      "last_confirmed": null
+    },
+    {
+      "id": "S024",
+      "lat": 40.75187,
+      "lon": -87.99681,
+      "road_from": "US-24 EB",
+      "road_to": "US-24/US-45 NB (Crescent St)",
+      "approach_direction": "EB",
+      "movement": "left",
+      "app": "Hammer",
+      "problem": "Pin in pork-chop slip; Hammer could grab it from the wrong side and detour",
+      "fixes": [
+        {
+          "role": "user pin",
+          "ok": false,
+          "votes": 0,
+          "lat": 40.75187,
+          "lon": -87.99681,
+          "pin": true,
+          "fix": "user: this point would also work, labeled wrong-way pork chop"
+        }
+      ],
+      "exclusions": [],
+      "zone": null,
+      "success_count": 0,
+      "fail_count": 1,
+      "votes_up": 0,
+      "votes_down": 0,
+      "status": "submitted",
+      "last_confirmed": null,
+      "note": "bot moved pin ~250 m north past the turn (40.75361,-87.99675); user offered the slip spot instead"
+    },
+    {
+      "id": "S025",
+      "lat": 40.00436,
+      "lon": -85.63749,
+      "road_from": "US-36 EB",
+      "road_to": "IN-109 NB",
+      "approach_direction": "EB",
+      "movement": "left",
+      "app": "Google",
+      "problem": "U-turn and detour after the left turn",
+      "fixes": [
+        {
+          "role": "stop-bar",
+          "ok": true,
+          "votes": 1,
+          "lat": 40.00436,
+          "lon": -85.63749,
+          "pin": true,
+          "fix": "user stop-line pin; Google check no longer showed U-turn"
+        },
+        {
+          "role": "ramp",
+          "ok": true,
+          "votes": 0,
+          "lat": 40.05195,
+          "lon": -85.65275,
+          "pin": true,
+          "fix": "user next pin on Scatterfield Rd"
+        }
+      ],
+      "exclusions": [],
+      "zone": {
+        "min_lat": 40.00436,
+        "max_lat": 40.05195,
+        "min_lon": -85.65275,
+        "max_lon": -85.63749,
+        "center": [
+          40.02815,
+          -85.64512
+        ]
+      },
+      "success_count": 1,
+      "fail_count": 0,
+      "votes_up": 1,
+      "votes_down": 0,
+      "status": "verified",
+      "last_confirmed": "2026-11-18"
+    },
+    {
+      "id": "S026",
+      "lat": 40.00436,
+      "lon": -85.63749,
+      "road_from": "US-36 EB",
+      "road_to": "IN-109 NB",
+      "approach_direction": "EB",
+      "movement": "left",
+      "app": "Hammer",
+      "problem": "Intersection pin snapped to IN-109 S leg; loop west/south of town",
+      "fixes": [
+        {
+          "role": "just past map-line split",
+          "ok": true,
+          "votes": 1,
+          "lat": 40.00437,
+          "lon": -85.63727,
+          "pin": true,
+          "fix": "user fix just past stop bar inside intersection on EB/left-turn line; Hammer preview clean"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 40.00436,
+          "lon": -85.63749,
+          "why": "stop-bar pin snapped to other leg in Hammer"
+        }
+      ],
+      "zone": {
+        "min_lat": 40.00437,
+        "max_lat": 40.00437,
+        "min_lon": -85.63727,
+        "max_lon": -85.63727,
+        "center": [
+          40.00437,
+          -85.63727
+        ]
+      },
+      "success_count": 1,
+      "fail_count": 1,
+      "votes_up": 1,
+      "votes_down": 0,
+      "status": "verified",
+      "last_confirmed": "2026-11-18"
+    },
+    {
+      "id": "S027",
+      "lat": 42.0269,
+      "lon": -96.1293,
+      "road_from": "I-29 Exit 112 off-ramp",
+      "road_to": "I-29 NB on-ramp",
+      "approach_direction": "EB",
+      "movement": "straight",
+      "app": "Google",
+      "problem": "Median removed; overlay still shows old layout",
+      "fixes": [
+        {
+          "role": "stop-bar ramp end",
+          "ok": true,
+          "votes": 1,
+          "lat": 42.02688,
+          "lon": -96.12909,
+          "pin": true,
+          "fix": "pin legs; POI 'median removed, cross direct'"
+        },
+        {
+          "role": "on-ramp past split",
+          "ok": true,
+          "votes": 0,
+          "lat": 42.02738,
+          "lon": -96.12969,
+          "pin": true
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 42.027,
+          "lon": -96.12969,
+          "why": "user pin 2 on cross road at split; looped"
+        }
+      ],
+      "zone": {
+        "min_lat": 42.02688,
+        "max_lat": 42.02738,
+        "min_lon": -96.12969,
+        "max_lon": -96.12909,
+        "center": [
+          42.02713,
+          -96.12939
+        ]
+      },
+      "success_count": 1,
+      "fail_count": 1,
+      "votes_up": 1,
+      "votes_down": 0,
+      "status": "verified",
+      "last_confirmed": "2026-11-18"
+    },
+    {
+      "id": "S028",
+      "lat": 41.14305,
+      "lon": -84.84858,
+      "road_from": "US-24 EB off-ramp",
+      "road_to": "US-24 EB on-ramp (straight across)",
+      "approach_direction": "EB",
+      "movement": "straight",
+      "app": "Hammer",
+      "problem": "Point 3 must take this exit",
+      "fixes": [
+        {
+          "role": "ramp-end stop bar",
+          "ok": true,
+          "votes": 1,
+          "lat": 41.14305,
+          "lon": -84.84854,
+          "pin": true,
+          "fix": "user pin: 'perfect in hammer'"
+        }
+      ],
+      "exclusions": [],
+      "zone": {
+        "min_lat": 41.14305,
+        "max_lat": 41.14305,
+        "min_lon": -84.84854,
+        "max_lon": -84.84854,
+        "center": [
+          41.14305,
+          -84.84854
+        ]
+      },
+      "success_count": 1,
+      "fail_count": 0,
+      "votes_up": 1,
+      "votes_down": 0,
+      "status": "verified",
+      "last_confirmed": "2026-11-19"
+    },
+    {
+      "id": "S029",
+      "lat": 41.14305,
+      "lon": -84.84858,
+      "road_from": "US-24 EB off-ramp",
+      "road_to": "US-24 EB on-ramp (straight across)",
+      "approach_direction": "EB",
+      "movement": "straight",
+      "app": "InRoute",
+      "problem": "Overlay lacks straight-across move; jog even with 2nd pin",
+      "fixes": [
+        {
+          "role": "POI instead of route pin",
+          "ok": true,
+          "votes": 1,
+          "pin": false,
+          "fix": "make exit start a POI with no ramp travel; route recalculates down the ramp"
+        },
+        {
+          "role": "moved pin",
+          "ok": false,
+          "votes": 0,
+          "lat": 41.14305,
+          "lon": -84.84862,
+          "pin": true,
+          "fix": "user: move west a few feet; did not solve"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 41.14305,
+          "lon": -84.84854,
+          "why": "pin that worked in Hammer did not work in InRoute"
+        }
+      ],
+      "zone": null,
+      "success_count": 1,
+      "fail_count": 1,
+      "votes_up": 1,
+      "votes_down": 0,
+      "status": "verified",
+      "last_confirmed": "2026-11-19"
+    },
+    {
+      "id": "S030",
+      "lat": 35.6004,
+      "lon": -82.5472,
+      "road_from": "I-240 WB",
+      "road_to": "I-240 WB",
+      "approach_direction": "WB",
+      "movement": "straight",
+      "app": "Hammer",
+      "problem": "Downtown detour around 14'4\"/14'8\" markers (car route; profile likely above marker)",
+      "fixes": [
+        {
+          "role": "hold on bridge/overpass deck",
+          "ok": false,
+          "votes": 0,
+          "lat": 35.60041,
+          "lon": -82.54717,
+          "pin": true,
+          "fix": "user anchor on interstate at overpass"
+        },
+        {
+          "role": "profile setting",
+          "ok": false,
+          "votes": 0,
+          "pin": false,
+          "fix": "match vehicle profile to trip (car/standard), no extra margin"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 35.60007,
+          "lon": -82.55214,
+          "why": "bot anchor; holding not confirmed"
+        }
+      ],
+      "zone": null,
+      "success_count": 0,
+      "fail_count": 1,
+      "votes_up": 0,
+      "votes_down": 0,
+      "status": "submitted",
+      "last_confirmed": null
+    },
+    {
+      "id": "S031",
+      "lat": 35.7266,
+      "lon": -82.5552,
+      "road_from": "I-26 WB",
+      "road_to": "I-26 WB",
+      "approach_direction": "WB",
+      "movement": "straight",
+      "app": "Hammer",
+      "problem": "US 25/70 detour around 13'10\" marker (car route; profile likely above marker)",
+      "fixes": [
+        {
+          "role": "hold on bridge/overpass deck",
+          "ok": false,
+          "votes": 0,
+          "lat": 35.72657,
+          "lon": -82.55519,
+          "pin": true,
+          "fix": "user anchor on interstate at overpass"
+        },
+        {
+          "role": "profile setting",
+          "ok": false,
+          "votes": 0,
+          "pin": false,
+          "fix": "match vehicle profile to trip (car/standard), no extra margin"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 35.72715,
+          "lon": -82.555,
+          "why": "bot anchor; holding not confirmed"
+        }
+      ],
+      "zone": null,
+      "success_count": 0,
+      "fail_count": 1,
+      "votes_up": 0,
+      "votes_down": 0,
+      "status": "submitted",
+      "last_confirmed": null
+    },
+    {
+      "id": "S032",
+      "lat": 36.123,
+      "lon": -82.4463,
+      "road_from": "I-26 WB",
+      "road_to": "I-26 WB",
+      "approach_direction": "WB",
+      "movement": "straight",
+      "app": "Hammer",
+      "problem": "Through-town detour around 10'/12'1\" markers (car route; profile likely above marker)",
+      "fixes": [
+        {
+          "role": "hold on bridge/overpass deck",
+          "ok": false,
+          "votes": 0,
+          "lat": 36.1228,
+          "lon": -82.44633,
+          "pin": true,
+          "fix": "user anchor on interstate at overpass"
+        },
+        {
+          "role": "profile setting",
+          "ok": false,
+          "votes": 0,
+          "pin": false,
+          "fix": "match vehicle profile to trip (car/standard), no extra margin"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 36.13718,
+          "lon": -82.43105,
+          "why": "bot anchor; holding not confirmed"
+        }
+      ],
+      "zone": null,
+      "success_count": 0,
+      "fail_count": 1,
+      "votes_up": 0,
+      "votes_down": 0,
+      "status": "submitted",
+      "last_confirmed": null
+    },
+    {
+      "id": "S033",
+      "lat": 39.2555,
+      "lon": -85.954,
+      "road_from": "I-65 NB",
+      "road_to": "I-65 NB",
+      "approach_direction": "NB",
+      "movement": "straight",
+      "app": "Hammer",
+      "problem": "Surface-road detour around 15'3\" marker (car route; profile likely above marker)",
+      "fixes": [
+        {
+          "role": "hold on bridge/overpass deck",
+          "ok": false,
+          "votes": 0,
+          "lat": 39.25553,
+          "lon": -85.95401,
+          "pin": true,
+          "fix": "user anchor on interstate at overpass"
+        },
+        {
+          "role": "profile setting",
+          "ok": false,
+          "votes": 0,
+          "pin": false,
+          "fix": "match vehicle profile to trip (car/standard), no extra margin"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 39.25553,
+          "lon": -85.95401,
+          "why": "bot anchor; holding not confirmed"
+        }
+      ],
+      "zone": null,
+      "success_count": 0,
+      "fail_count": 1,
+      "votes_up": 0,
+      "votes_down": 0,
+      "status": "submitted",
+      "last_confirmed": null
+    },
+    {
+      "id": "S034",
+      "lat": 44.86292,
+      "lon": -93.29982,
+      "road_from": "I-35W NB",
+      "road_to": "I-494 WB (flyover)",
+      "approach_direction": "NB",
+      "movement": "ramp-merge",
+      "app": "InRoute",
+      "problem": "Early ramp pin near diverge snapped off I-35W onto American Blvd W / Lyndale Ave S / Penn Ave S surface-street loop",
+      "fixes": [
+        {
+          "role": "flyover ramp",
+          "ok": true,
+          "votes": 1,
+          "lat": 44.86292,
+          "lon": -93.29982,
+          "pin": true,
+          "fix": "user pin up on the I-35W NB to I-494 WB flyover ramp itself; InRoute screenshot confirmed clean flyover with no loops"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 44.86051,
+          "lon": -93.29714,
+          "why": "bot ramp pin too close to diverge/American Blvd W; caused surface-street loop via American Blvd W, Lyndale Ave S, and Penn Ave S"
+        }
+      ],
+      "zone": {
+        "min_lat": 44.86292,
+        "max_lat": 44.86292,
+        "min_lon": -93.29982,
+        "max_lon": -93.29982,
+        "center": [
+          44.86292,
+          -93.29982
+        ]
+      },
+      "success_count": 1,
+      "fail_count": 1,
+      "votes_up": 1,
+      "votes_down": 0,
+      "status": "verified",
+      "last_confirmed": "2026-12-17"
+    },
+    {
+      "id": "S035",
+      "lat": 45.45584,
+      "lon": -94.11631,
+      "road_from": "Stearns CR 75 SB (Opportunity Dr)",
+      "road_to": "74th St S EB (St. Cloud, MN)",
+      "approach_direction": "SB",
+      "movement": "left",
+      "app": "Hammer",
+      "problem": "Hammer does not recognize 74th St S as a road; placing an end pin on 74th St S caused a long detour/loop down CR 75 to Clearwater and back",
+      "fixes": [
+        {
+          "role": "end at intersection",
+          "ok": true,
+          "votes": 1,
+          "lat": 45.45584,
+          "lon": -94.11631,
+          "pin": true,
+          "fix": "end the Hammer route at the CR 75 SB stop-bar pin at 74th St S instead of placing a pin on 74th St S"
+        }
+      ],
+      "exclusions": [
+        {
+          "lat": 45.45614,
+          "lon": -94.11293,
+          "why": "end pin on 74th St S not recognized as a road by Hammer; triggered Clearwater loop"
+        }
+      ],
+      "zone": {
+        "min_lat": 45.45584,
+        "max_lat": 45.45584,
+        "min_lon": -94.11631,
+        "max_lon": -94.11631,
+        "center": [
+          45.45584,
+          -94.11631
+        ]
+      },
+      "success_count": 1,
+      "fail_count": 1,
+      "votes_up": 1,
+      "votes_down": 0,
+      "status": "verified",
+      "last_confirmed": "2026-12-17"
+    }
+  ]
+}
