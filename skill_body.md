@@ -519,6 +519,8 @@ In GPX files embed the full form in `<metadata><desc>` and the short form in the
 
 ## 11. Working rules
 
+**Public shared repository:** `https://github.com/s49fzk52z2-alt/cmv-trip-planning` — pull the latest `community_spots/spots.json`, `community_spots/app_profiles/`, `audit_pins.py`, `state_reference/`, `oversize_parking/`, and `DISCLAIMER.md` from here (raw files under `https://raw.githubusercontent.com/s49fzk52z2-alt/cmv-trip-planning/main/`).
+
 - Keep an active trip folder with only current files (current survey, permits, routes).
   After the trip, purge trip-only files; keep methods, scripts and rules.
 - Log every build step in a check log (stop-bar audit lines, checks, moves, holds, open
